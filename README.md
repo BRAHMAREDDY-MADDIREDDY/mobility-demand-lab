@@ -1,5 +1,7 @@
 # Mobility Demand Lab
 
+[![Python CI](https://github.com/BRAHMAREDDY-MADDIREDDY/mobility-demand-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/BRAHMAREDDY-MADDIREDDY/mobility-demand-lab/actions/workflows/ci.yml)
+
 A small, reproducible **civil regional mobility analytics** portfolio prototype. It transforms fictional monthly, aggregate intercity trips into directed origin–destination summaries, estimates great-circle distances, and computes mode shares only when coverage is complete. It illustrates the data-engineering and analytical concepts behind a regional travel-demand study.
 
 **Provenance:** This learning prototype was implemented with AI assistance for Brahma Reddy Maddireddy's portfolio and practice. All city names, coordinates and trip counts are invented solely for the demonstration. It is not affiliated with any employer, contains no actual mobility data or personal location records, and is not a production or predictive model.
@@ -36,7 +38,7 @@ For January 2026:
 | B → A | 272.35 | 1000 | 10% | 63% | 27% | Complete |
 | C → B | 369.34 | 500 | — | — | — | Partial |
 
-The figures are fictional, not market estimates. Locally tested with Python 3.12: 15 tests pass, including deterministic CLI output and deliberate input failures. The GitHub Actions workflow is supplied for Python 3.11/3.12; remote CI status must be checked after publication. Fractional shares are rounded independently; their rounded total can differ slightly from one.
+The figures are fictional, not market estimates. Locally tested with Python 3.12: 15 tests pass, including deterministic CLI output and deliberate input failures. The initial GitHub Actions run passed for Python 3.11/3.12: [run 51368360261](https://github.com/BRAHMAREDDY-MADDIREDDY/mobility-demand-lab/actions/runs/51368360261). Fractional shares are rounded independently; their rounded total can differ slightly from one.
 
 ## Limitations and real-world extensions
 
